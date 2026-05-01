@@ -1,9 +1,4 @@
-# Road Intersection (Rust + SDL2)
-
-Traffic, traffic, traffic...
-
-This project implements a traffic control strategy for a 4-way road intersection and visualizes it with a simulation using **Rust** and **SDL2**.
-
+# Road Intersection
 ## Objectives
 
 Create a simulation that models:
