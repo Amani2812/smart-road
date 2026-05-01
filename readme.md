@@ -123,6 +123,7 @@ cargo run
 
 - Rust + SDL2 simulation loop
 - 4-way intersection rendering
+- Intersection layout asset in `assets/intersection_layout.txt`
 - Red/green traffic light phases
 - Congestion-aware phase extension
 - Vehicle route coloring:
@@ -130,8 +131,11 @@ cargo run
   - Right turn: cyan
   - Straight: green
 - Safety-distance following logic
+- Route-aware movement for left, right, and straight paths
+- Multiple vehicle speeds with slowdown near unsafe conflicts
 - Anti-spam spawning with cooldown and spawn-gap checks
 - Keyboard controls as specified
+- Exit statistics window with throughput, velocity, timing, close-call, and congestion metrics
 
 ## Bonus Ideas
 

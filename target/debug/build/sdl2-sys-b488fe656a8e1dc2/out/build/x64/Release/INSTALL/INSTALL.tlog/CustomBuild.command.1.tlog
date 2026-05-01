@@ -1,0 +1,10 @@
+^C:\USERS\AMANI\ROAD_INTERSECTION\TARGET\DEBUG\BUILD\SDL2-SYS-B488FE656A8E1DC2\OUT\BUILD\CMAKEFILES\64EE23BD347EA2416CA7C27BD4741A08\INSTALL_FORCE.RULE
+setlocal
+cd .
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

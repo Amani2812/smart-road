@@ -1,0 +1,10 @@
+^C:\USERS\AMANI\ROAD_INTERSECTION\TARGET\DEBUG\BUILD\SDL2-SYS-B488FE656A8E1DC2\OUT\BUILD\CMAKEFILES\64EE23BD347EA2416CA7C27BD4741A08\GENERATE.STAMP.RULE
+setlocal
+C:\Users\amani\scoop\apps\mingw-winlibs\current\bin\cmake.exe -SC:/Users/amani/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sdl2-sys-0.38.0/SDL -BC:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/SDL2.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

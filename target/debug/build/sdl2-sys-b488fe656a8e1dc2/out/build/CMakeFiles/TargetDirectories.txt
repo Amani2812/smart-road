@@ -1,0 +1,8 @@
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/sdl_headers_copy.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/SDL2main.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/SDL2.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/SDL2_test.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/uninstall.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/INSTALL.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/amani/road_intersection/target/debug/build/sdl2-sys-b488fe656a8e1dc2/out/build/CMakeFiles/ZERO_CHECK.dir
